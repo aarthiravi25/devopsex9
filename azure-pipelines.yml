@@ -2,7 +2,7 @@ trigger:
 - main
 
 pool: Testdemo
-pool: JADKHAN
+
 
 steps:
 - task: Maven@4
